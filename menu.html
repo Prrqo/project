@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliva | Our Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a class="logo" href="index.html">oliva<span>.</span></a>
+        <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="reservation.html" class="nav-button">Book a Table</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">FRESH FROM OUR KITCHEN</p>
+        <h1>Our Menu</h1>
+        <p>Prepared with care. Served with love.</p>
+    </section>
+
+    <section class="container section">
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="main">Main Dishes</button>
+            <button class="filter-btn" data-filter="pizza">Pizza</button>
+            <button class="filter-btn" data-filter="salad">Salads</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="food-grid">
+
+            <article class="food-card menu-item" data-category="main">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Fresh pasta">
+                <div class="food-info">
+                    <h3>Fresh Pasta</h3>
+                    <p>Homemade pasta, parmesan, herbs and tomato sauce.</p>
+                    <span class="price">$14</span>
+                </div>
+            </article>
+
+            <article class="food-card menu-item" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Classic pizza">
+                <div class="food-info">
+                    <h3>Classic Pizza</h3>
+                    <p>Mozzarella, tomato sauce and fresh basil.</p>
+                    <span class="price">$16</span>
+                </div>
+            </article>
+
+            <article class="food-card menu-item" data-category="salad">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Garden salad">
+                <div class="food-info">
+                    <h3>Garden Salad</h3>
+                    <p>Seasonal vegetables and house dressing.</p>
+                    <span class="price">$10</span>
+                </div>
+            </article>
+
+            <article class="food-card menu-item" data-category="main">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700" alt="Grilled meat">
+                <div class="food-info">
+                    <h3>Grilled Steak</h3>
+                    <p>Grilled steak with rosemary potatoes.</p>
+                    <span class="price">$24</span>
+                </div>
+            </article>
+
+            <article class="food-card menu-item" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Chocolate cake">
+                <div class="food-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich chocolate cake with a soft center.</p>
+                    <span class="price">$8</span>
+                </div>
+            </article>
+
+            <article class="food-card menu-item" data-category="main">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700" alt="Mushroom pasta">
+                <div class="food-info">
+                    <h3>Creamy Mushroom Pasta</h3>
+                    <p>Mushrooms, cream, parmesan and fresh herbs.</p>
+                    <span class="price">$18</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a href="index.html" class="logo">oliva<span>.</span></a>
+        <p>© <span id="year"></span> Oliva Restaurant.</p>
+        <a href="contact.html">Contact us</a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
