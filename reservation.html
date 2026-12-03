@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliva | Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a class="logo" href="index.html">oliva<span>.</span></a>
+        <button class="menu-toggle" aria-label="Open navigation"
+            aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="reservation.html" class="nav-button active">Book a Table</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-heading">
+        <p class="eyebrow">SAVE YOUR SEAT</p>
+        <h1>Make a Reservation</h1>
+        <p>We look forward to welcoming you.</p>
+    </section>
+
+    <section class="container section">
+        <form class="reservation-form" id="reservation-form">
+
+            <div class="form-grid">
+
+                <label>
+                    Full Name
+                    <input type="text" name="name"
+                        placeholder="Your full name" required>
+                </label>
+
+                <label>
+                    Email Address
+                    <input type="email" name="email"
+                        placeholder="Your email" required>
+                </label>
+
+                <label>
+                    Phone Number
+                    <input type="tel" name="phone"
+                        placeholder="Your phone number" required>
+                </label>
+
+                <label>
+                    Number of Guests
+                    <select name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+                        <option value="7">7 People</option>
+                        <option value="8">8 People</option>
+                    </select>
+                </label>
+
+                <label>
+                    Reservation Date
+                    <input type="date" name="date" id="reservation-date"
+                        required>
+                </label>
+
+                <label>
+                    Reservation Time
+                    <select name="time" required>
+                        <option value="">Choose a time</option>
+                        <option>12:00 PM</option>
+                        <option>1:00 PM</option>
+                        <option>2:00 PM</option>
+                        <option>3:00 PM</option>
+                        <option>5:00 PM</option>
+                        <option>6:00 PM</option>
+                        <option>7:00 PM</option>
+                        <option>8:00 PM</option>
+                        <option>9:00 PM</option>
+                        <option>10:00 PM</option>
+                    </select>
+                </label>
+
+            </div>
+
+            <label>
+                Special Requests
+                <textarea name="requests"
+                    placeholder="Any additional requests?"></textarea>
+            </label>
+
+            <button type="submit" class="button">
+                Send Reservation Request
+            </button>
+
+            <p id="reservation-message" role="status"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a href="index.html" class="logo">oliva<span>.</span></a>
+        <p>© <span id="year"></span> Oliva Restaurant.</p>
+        <a href="contact.html">Contact us</a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
